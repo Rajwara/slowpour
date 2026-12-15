@@ -36,7 +36,7 @@ section,header,footer{padding-inline:var(--pad);position:relative}
 .hero-side h2,.eyebrow{font:400 26px/1.2 var(--head);color:var(--orange);text-transform:uppercase;margin-bottom:6px}
 /* statement */
 .statement{padding-block:clamp(70px,8vw,130px) clamp(80px,8vw,124px);text-align:center}
-.statement .display{max-width:1160px;margin:22px auto 0}.statement img{display:inline-block}.i-cup{height:1.75em;margin-block:-.2em;vertical-align:-.42em}.i-bean{height:1em;vertical-align:-.08em;margin-inline:.1em}
+.statement .display{max-width:1160px;margin:22px auto 0}.statement img{display:inline-block}.i-cup{height:1.1em;margin-block:-.2em;vertical-align:-.12em}.i-bean{height:1em;vertical-align:-.08em;margin-inline:.1em}
 /* panels */
 .panel{margin-inline:var(--pad);padding:clamp(40px,5.2vw,80px) clamp(18px,4vw,60px);border-radius:32px}
 .menu{background:var(--paper)}

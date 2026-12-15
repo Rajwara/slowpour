@@ -28,7 +28,7 @@ export function TopBar() {
   return (
     <div className="topbar" id="topbar" ref={bar}>
       <p>
-        <img src="/images/inline-bean.png" alt="" width={28} height={21} />
+        <img src="/images/inline-bean.webp" alt="" width={28} height={19} />
         Cold-steeped overnight, poured fresh all day. <a href="#menu">See the menu</a>
       </p>
       <button id="closebar" aria-label="Dismiss announcement" onClick={dismiss}>

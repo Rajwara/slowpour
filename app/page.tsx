@@ -64,13 +64,13 @@ export default function Home() {
             Slow poured<br />for fast days
           </Split>
           <div className="hero-art">
-            <img className="splash" src="/images/hero-splash.png" alt="" />
+            <img className="splash" src="/images/hero-splash.webp" alt="" />
             <div className="cup-wrap">
               <img className="cup" src="/images/hero-cup.webp" alt="Iced oat latte with caramel ribbons in a tall glass" />
             </div>
           </div>
           <div className="hero-side left">
-            <img src="/images/hero-bag.png" alt="Bag of Kavora coffee beans" />
+            <img src="/images/hero-bag.webp" alt="Bag of Kavora coffee beans" />
             <p>
               Small batches,
               <br />
@@ -78,7 +78,7 @@ export default function Home() {
             </p>
           </div>
           <div className="hero-side right">
-            <img src="/images/hero-beans.png" alt="Scattered coffee beans" />
+            <img src="/images/hero-beans.webp" alt="Scattered coffee beans" />
             <h2>The roast</h2>
             <p>Every drink starts with beans we pick by taste.</p>
           </div>
@@ -89,8 +89,8 @@ export default function Home() {
             About Kavora
           </h2>
           <Split as="p" mode="words" className="display">
-            Good coffee <img src="/images/inline-cup.png" alt="" className="i-cup" /> should slow the day down. We start with honest beans{" "}
-            <img src="/images/inline-bean.png" alt="" className="i-bean" /> and take our time with the rest
+            Good coffee <img src="/images/inline-cup.webp" alt="" className="i-cup" /> should slow the day down. We start with honest beans{" "}
+            <img src="/images/inline-bean.webp" alt="" className="i-bean" /> and take our time with the rest
           </Split>
         </section>
 
