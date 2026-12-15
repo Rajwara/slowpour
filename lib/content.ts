@@ -5,7 +5,7 @@ export type MenuTab = { key: string; label: string; items: Drink[] };
 
 const d = (name: string, price: number, rating: number): Drink => ({ name, price, rating });
 
-/** Images are read from /public/images/menu-{key}-{n}.png (n = 1..6). */
+/** Images are read from /public/images/menu-{key}-{n}.webp (n = 1..6). */
 export const MENU: MenuTab[] = [
   {
     key: "popular",

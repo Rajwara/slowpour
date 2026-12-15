@@ -102,7 +102,7 @@ export function Menu() {
       </div>
       <div className="grid" id="grid" role="tabpanel" aria-labelledby={`t${tab}`} ref={grid}>
         {current.items.map((drink, j) => (
-          <Item key={`${current.key}-${j}`} drink={drink} src={`/images/menu-${current.key}-${j + 1}.png`} />
+          <Item key={`${current.key}-${j}`} drink={drink} src={`/images/menu-${current.key}-${j + 1}.webp`} />
         ))}
       </div>
     </>

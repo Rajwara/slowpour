@@ -17,7 +17,7 @@ export function Film() {
   return (
     <>
       <button className="film" id="film" aria-label="Play the film" onClick={open}>
-        <img src="/images/video-poster.png" alt="Barista locking a portafilter into an espresso machine" />
+        <img src="/images/video-poster.webp" alt="Barista locking a portafilter into an espresso machine" />
         <span className="play">
           <svg viewBox="0 0 24 24">
             <path d="M7 4l13 8-13 8z" />
@@ -41,7 +41,7 @@ export function Film() {
               <video src={FILM_VIDEO} controls autoPlay playsInline />
             ) : (
               <>
-                <img src="/images/video-poster.png" alt="" />
+                <img src="/images/film-still.webp" alt="A hand resting beside a cream-topped espresso" />
                 <p>Your film plays here. Set FILM_VIDEO in lib/content.ts to the video&apos;s path.</p>
               </>
             ))}

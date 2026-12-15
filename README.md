@@ -28,7 +28,7 @@ Or from the command line: `npx vercel` (preview) and `npx vercel --prod`.
 | Page text and sections | `app/page.tsx` |
 | Colours and type sizes | `:root` variables at the top of `app/globals.css` |
 | Page title and description | `metadata` in `app/layout.tsx` |
-| Images | `public/images/` (keep the same filenames; menu images are `menu-{tab}-{1..6}.png`) |
+| Images | `public/images/` (keep the same filenames; menu images are `menu-{tab}-{1..6}.webp`). Full-size originals are kept in `assets/originals/` (not served). |
 | Animations | `components/Animations.tsx` |
 
 - **Film:** put a video in `public/images/` and set `FILM_VIDEO = "/images/film.mp4"` in `lib/content.ts`.

@@ -66,7 +66,7 @@ export default function Home() {
           <div className="hero-art">
             <img className="splash" src="/images/hero-splash.png" alt="" />
             <div className="cup-wrap">
-              <img className="cup" src="/images/hero-cup.png" alt="Iced latte in a clear takeaway cup" />
+              <img className="cup" src="/images/hero-cup.webp" alt="Iced oat latte with caramel ribbons in a tall glass" />
             </div>
           </div>
           <div className="hero-side left">
@@ -196,7 +196,7 @@ export default function Home() {
 
         <section className="info">
           <div className="pic" data-fade>
-            <img src="/images/cafe-interior.png" alt="Inside the café, with leather armchairs around a small table" />
+            <img src="/images/cafe-interior.webp" alt="A sunlit café corner with leather armchairs around a small table" />
           </div>
           <div>
             <Split as="h2" mode="words" className="display">
@@ -222,8 +222,8 @@ export default function Home() {
         </section>
 
         <section className="cta">
-          <img className="g1" src="/images/cta-drink-left.png" alt="Iced mocha topped with whipped cream" />
-          <img className="g2" src="/images/cta-drink-right.png" alt="Caramel iced coffee topped with whipped cream" />
+          <img className="g1" src="/images/cta-drink-left.webp" alt="Layered caramel mocha topped with whipped cream" />
+          <img className="g2" src="/images/cta-drink-right.webp" alt="Iced caramel macchiato topped with whipped cream" />
           <h2>
             <span className="bar b1">
               <Split mode="words">Your next cup</Split>
